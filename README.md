@@ -1,0 +1,1 @@
+A.E.G.I.S. (Artificial Engine for Guarding Internet Security) is an AI-powered platform that defends against phishing, deepfakes, misinformation, and cyberattacks. With rapid response tools and live threat intelligence, it empowers users to detect, act, and stay secure online.
