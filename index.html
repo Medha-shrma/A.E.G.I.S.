@@ -1,0 +1,491 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>A.E.G.I.S. Dashboard</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="relative min-h-screen">
+        <div class="absolute inset-0 z-0 gradient-bg"></div>
+
+        <nav class="bg-gray-900 bg-opacity-80 backdrop-blur-sm sticky top-0 z-50 shadow-lg px-8 py-4">
+            <div class="max-w-7xl mx-auto flex justify-between items-center">
+                <div class="flex items-center space-x-2">
+                    <div class="h-8 w-8 text-white">
+                        <svg width="100%" height="100%" viewBox="0 0 512 512" fill="currentColor" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M256 0C114.6 0 0 114.6 0 256s114.6 256 256 256s256-114.6 256-256S397.4 0 256 0zm-15.6 156.4L105.8 384h30.8l47.6-111.4l1.3-1.3l1.3 1.3l47.6 111.4h30.8l-134.6-227.6h-13.6zM294.6 182.2l-23.7 39.4c-4.7 7.8-15.3 7.8-20 0l-23.7-39.4h67.4z" />
+                             <svg width="100%" height="100%" viewBox="0 0 512 512" fill="currentColor" xmlns="http://www.w3.org/2000/svg">
+                                <path fill-rule="evenodd" clip-rule="evenodd" d="M256 0c-141.4 0-256 114.6-256 256s114.6 256 256 256s256-114.6 256-256S397.4 0 256 0zM256 464c-114.9 0-208-93.1-208-208S141.1 48 256 48s208 93.1 208 208s-93.1 208-208 208z" fill="none" stroke="currentColor" stroke-width="20"/>
+                                <path d="M256 0v160M256 352v160M224 160h64M224 352h64M256 192a32 32 0 1 0 0-64 32 32 0 1 0 0 64z" fill="none" stroke="currentColor" stroke-width="20" stroke-linecap="round"/>
+                                <circle cx="256" cy="256" r="100" fill="none" stroke="currentColor" stroke-width="4"/>
+                                <circle cx="256" cy="256" r="60" fill="none" stroke="currentColor" stroke-width="4"/>
+                                <circle cx="256" cy="256" r="20" fill="currentColor"/>
+                                <path d="M256 166l50 50h-100l50-50z" fill="currentColor"/>
+                            </svg>
+                        </svg>
+                    </div>
+                    <span class="text-xl font-bold text-white">A.E.G.I.S.</span>
+                    <span class="text-sm font-light text-gray-400">ARTIFICIAL ENGINE FOR GUARDING INTERNET SECURITY</span>
+                </div>
+                <div class="hidden md:flex space-x-6 text-sm">
+                    <a href="#" class="text-white hover:text-blue-400 font-medium transition duration-300">Dashboard</a>
+                    <a href="#" class="text-gray-400 hover:text-blue-400 transition duration-300">Threat Intel</a>
+                    <a href="#" class="text-gray-400 hover:text-blue-400 transition duration-300">Analytics</a>
+                    <a href="#" class="text-gray-400 hover:text-blue-400 transition duration-300">Reports</a>
+                </div>
+                <div class="flex items-center space-x-4 text-gray-400 text-sm">
+                    <a href="#" class="hover:text-blue-400 transition duration-300">Log in</a>
+                    <a href="#" class="hover:text-blue-400 transition duration-300">Sign up</a>
+                    <button class="bg-blue-600 hover:bg-blue-700 text-white font-medium py-1 px-4 rounded-full transition duration-300">Share</button>
+                </div>
+            </div>
+        </nav>
+
+        <main class="relative z-10 max-w-7xl mx-auto px-8 py-12 space-y-16">
+
+            <section id="hero" class="flex flex-col md:flex-row items-center justify-between py-12 space-y-8 md:space-y-0">
+                <div class="w-full md:w-1/2">
+                    <div class="animate-fadeIn">
+                        <h1 class="text-4xl md:text-6xl font-bold text-white leading-tight mb-4">A.E.G.I.S.—Your<br>A.I. Shield Against<br>Digital Threats</h1>
+                        <p class="text-lg text-gray-400 mb-8 max-w-lg">Advanced threat detection powered by machine learning. Detect phishing, fake news, deepfakes, and sophisticated cyber attacks in real-time.</p>
+                        <div class="flex space-x-4">
+                            <button class="bg-blue-600 hover:bg-blue-700 text-white font-semibold py-3 px-6 rounded-lg transition duration-300">Start Deep Scan</button>
+                            <button class="bg-transparent border border-gray-600 hover:border-blue-600 text-white font-semibold py-3 px-6 rounded-lg transition duration-300">Explore Features</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="w-full md:w-1/2 flex justify-center items-center">
+                    <div class="w-72 h-72 rounded-full border-4 border-blue-600 flex items-center justify-center">
+                        <div class="w-64 h-64 rounded-full border-2 border-blue-500 flex items-center justify-center animate-pulse">
+                            <div class="w-56 h-56 rounded-full border border-blue-400 flex items-center justify-center">
+                                <div class="w-48 h-48 rounded-full bg-blue-600 bg-opacity-20 flex items-center justify-center">
+                                    <div class="w-12 h-12 rounded-full bg-blue-600"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section id="security-modules" class="space-y-6">
+                <div class="flex justify-between items-center">
+                    <h2 class="text-2xl font-bold text-white">Security Modules</h2>
+                    <span class="text-sm font-light text-gray-400">4 Active Systems</span>
+                </div>
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+                    <div class="bg-gray-800 rounded-2xl p-6 shadow-xl animate-fadeIn card-glow cursor-pointer" onclick="toggleGlow(this)">
+                        <div class="flex justify-between items-start mb-4">
+                            <div class="text-4xl text-blue-400">
+                                <svg xmlns="http://www.w3.org/2000/svg" fill="currentColor" viewBox="0 0 512 512" class="w-10 h-10">
+                                    <path d="M256 512A256 256 0 1 0 256 0a256 256 0 1 0 0 512zM256 48A208 208 0 1 1 256 464A208 208 0 1 1 256 48zM256 128a128 128 0 1 1 0 256 128 128 0 1 1 0-256zm0 176a48 48 0 1 0 0-96 48 48 0 1 0 0 96zM32 256a224 224 0 1 1 448 0A224 224 0 1 1 32 256zM256 96a160 160 0 1 0 0 320 160 160 0 1 0 0-320z"/>
+                                </svg>
+                            </div>
+                            <span class="status-badge bg-green-500 bg-opacity-20 text-green-400">Active</span>
+                        </div>
+                        <h3 class="text-xl font-semibold text-white">PhishRadar</h3>
+                        <p class="text-sm text-gray-400 mt-2 mb-4">AI-powered phishing detection with real-time URL analysis and visual threat assessment.</p>
+                        <div class="flex items-center space-x-2 text-sm text-gray-300 mb-2">
+                            <i class="fas fa-link text-blue-400"></i>
+                            <span>127 threats blocked</span>
+                        </div>
+                        <div class="flex items-center space-x-2 text-sm text-gray-300">
+                            <i class="fas fa-shield-alt text-green-400"></i>
+                            <span>99.3% threat assessment</span>
+                        </div>
+                        <a href="#" class="text-blue-500 hover:text-blue-400 text-sm mt-4 inline-block font-medium transition duration-300">→ Click for details</a>
+                    </div>
+                    <div class="bg-gray-800 rounded-2xl p-6 shadow-xl animate-fadeIn card-glow cursor-pointer" onclick="toggleGlow(this)" style="animation-delay: 0.1s;">
+                        <div class="flex justify-between items-start mb-4">
+                            <div class="text-4xl text-blue-400">
+                                <svg xmlns="http://www.w3.org/2000/svg" fill="currentColor" viewBox="0 0 512 512" class="w-10 h-10">
+                                    <path d="M256 288A144 144 0 1 0 256 0a144 144 0 1 0 0 288zM288 320L192 480H64l32-160h96l-32 160h128l-32-160h96l32 160h-128l32-160H288zm0 0a144 144 0 1 0 0 288A144 144 0 1 0 288 0zM192 480l-96-192-32 160h96l-32 160zM384 480l-96-192-32 160h96l-32 160z"/>
+                                </svg>
+                            </div>
+                            <span class="status-badge bg-green-500 bg-opacity-20 text-green-400">Active</span>
+                        </div>
+                        <h3 class="text-xl font-semibold text-white">SocialArmor</h3>
+                        <p class="text-sm text-gray-400 mt-2 mb-4">Advanced deepfake detection and social engineering protection using neural networks.</p>
+                        <div class="flex items-center space-x-2 text-sm text-gray-300 mb-2">
+                            <i class="fas fa-robot text-red-400"></i>
+                            <span>89 threats blocked</span>
+                        </div>
+                        <div class="flex items-center space-x-2 text-sm text-gray-300">
+                            <i class="fas fa-brain text-green-400"></i>
+                            <span>98.7% protection</span>
+                        </div>
+                        <a href="#" class="text-blue-500 hover:text-blue-400 text-sm mt-4 inline-block font-medium transition duration-300">→ Click for details</a>
+                    </div>
+                    <div class="bg-gray-800 rounded-2xl p-6 shadow-xl animate-fadeIn card-glow cursor-pointer" onclick="toggleGlow(this)" style="animation-delay: 0.2s;">
+                        <div class="flex justify-between items-start mb-4">
+                            <div class="text-4xl text-blue-400">
+                                <svg xmlns="http://www.w3.org/2000/svg" fill="currentColor" viewBox="0 0 512 512" class="w-10 h-10">
+                                    <path d="M416 0H96c-17.7 0-32 14.3-32 32v448c0 17.7 14.3 32 32 32h320c17.7 0 32-14.3 32-32V32c0-17.7-14.3-32-32-32zM320 384H192c-8.8 0-16 7.2-16 16s7.2 16 16 16h128c8.8 0 16-7.2 16-16s-7.2-16-16-16zM416 32V256H96V32h320z"/>
+                                </svg>
+                            </div>
+                            <span class="status-badge bg-yellow-500 bg-opacity-20 text-yellow-400">Scanning</span>
+                        </div>
+                        <h3 class="text-xl font-semibold text-white">NewsGuard AI</h3>
+                        <p class="text-sm text-gray-400 mt-2 mb-4">Machine learning-based fake news detection with sentiment analysis and source verification.</p>
+                        <div class="flex items-center space-x-2 text-sm text-gray-300 mb-2">
+                            <i class="fas fa-file-invoice text-red-400"></i>
+                            <span>234 threats blocked</span>
+                        </div>
+                        <div class="flex items-center space-x-2 text-sm text-gray-300">
+                            <i class="fas fa-check-circle text-green-400"></i>
+                            <span>97.8% verification</span>
+                        </div>
+                        <a href="#" class="text-blue-500 hover:text-blue-400 text-sm mt-4 inline-block font-medium transition duration-300">→ Click for details</a>
+                    </div>
+                    <div class="bg-gray-800 rounded-2xl p-6 shadow-xl animate-fadeIn card-glow cursor-pointer" onclick="toggleGlow(this)" style="animation-delay: 0.3s;">
+                        <div class="flex justify-between items-start mb-4">
+                            <div class="text-4xl text-blue-400">
+                                <svg xmlns="http://www.w3.org/2000/svg" fill="currentColor" viewBox="0 0 512 512" class="w-10 h-10">
+                                    <path d="M472 64H40c-13.3 0-24 10.7-24 24v288c0 13.3 10.7 24 24 24h136v64H40c-13.3 0-24 10.7-24 24s10.7 24 24 24h160v-64h136c13.3 0 24-10.7 24-24V88c0-13.3-10.7-24-24-24zM400 320H112V96h288v224z"/>
+                                </svg>
+                            </div>
+                            <span class="status-badge bg-blue-500 bg-opacity-20 text-blue-400">Monitoring</span>
+                        </div>
+                        <h3 class="text-xl font-semibold text-white">PhishTrap Pi</h3>
+                        <p class="text-sm text-gray-400 mt-2 mb-4">Distributed honeypot network monitoring system with automated threat intelligence gathering.</p>
+                        <div class="flex items-center space-x-2 text-sm text-gray-300 mb-2">
+                            <i class="fas fa-bug text-red-400"></i>
+                            <span>56 threats blocked</span>
+                        </div>
+                        <div class="flex items-center space-x-2 text-sm text-gray-300">
+                            <i class="fas fa-percent text-green-400"></i>
+                            <span>99.1% intelligence</span>
+                        </div>
+                        <a href="#" class="text-blue-500 hover:text-blue-400 text-sm mt-4 inline-block font-medium transition duration-300">→ Click for details</a>
+                    </div>
+                </div>
+            </section>
+
+            <section id="response-center" class="space-y-6 pt-16">
+                <div class="text-center">
+                    <span class="text-sm font-medium text-gray-400">Quick Actions Hub</span>
+                    <h2 class="text-3xl font-bold text-white mt-2">Rapid Response Center</h2>
+                    <p class="text-lg text-gray-400 mt-2">Execute critical security operations with one-click deployment</p>
+                </div>
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+                    <div class="bg-gray-800 rounded-2xl p-6 shadow-xl flex flex-col items-center text-center animate-fadeIn card-glow cursor-pointer" onclick="toggleGlow(this)" style="animation-delay: 0.4s;">
+                        <div class="text-4xl text-blue-400 mb-4">
+                            <svg xmlns="http://www.w3.org/2000/svg" fill="currentColor" viewBox="0 0 512 512" class="w-10 h-10">
+                                <path d="M128 32C92.7 32 64 60.7 64 96v256c0 35.3 28.7 64 64 64h192c35.3 0 64-28.7 64-64V96c0-35.3-28.7-64-64-64H128zM384 192v160c0 17.7-14.3 32-32 32H160c-17.7 0-32-14.3-32-32V192c0-17.7 14.3-32 32-32h192c17.7 0 32 14.3 32 32zM128 448h192c35.3 0 64-28.7 64-64V96c0-35.3-28.7-64-64-64H128C92.7 32 64 60.7 64 96v288c0 35.3 28.7 64 64 64zm64-96h64c8.8 0 16-7.2 16-16s-7.2-16-16-16h-64c-8.8 0-16 7.2-16 16s7.2 16 16 16z"/>
+                            </svg>
+                        </div>
+                        <h3 class="text-xl font-semibold text-white">AI Deep Scan</h3>
+                        <p class="text-sm text-gray-400 mt-2 mb-4">Advanced AI-powered threat analysis</p>
+                        <span class="status-badge bg-blue-500 bg-opacity-20 text-blue-400 mb-4">Ready</span>
+                        <a href="#" class="text-blue-500 hover:text-blue-400 text-sm inline-block font-medium transition duration-300">Execute →</a>
+                    </div>
+                    <div class="bg-gray-800 rounded-2xl p-6 shadow-xl flex flex-col items-center text-center animate-fadeIn card-glow cursor-pointer" onclick="toggleGlow(this)" style="animation-delay: 0.5s;">
+                        <div class="text-4xl text-blue-400 mb-4">
+                            <svg xmlns="http://www.w3.org/2000/svg" fill="currentColor" viewBox="0 0 512 512" class="w-10 h-10">
+                                <path d="M459.7 192.3c21.6 21.6 34.3 50.8 34.3 83.7s-12.7 62.1-34.3 83.7l-15.6 15.6c-4.7 4.7-12.3 4.7-17 0l-33.9-33.9c-4.7-4.7-4.7-12.3 0-17l15.6-15.6c11.7-11.7 18.2-27.2 18.2-43.9s-6.5-32.2-18.2-43.9L288 88.5c-11.7-11.7-27.2-18.2-43.9-18.2s-32.2 6.5-43.9 18.2l-40.8 40.8c-11.7 11.7-18.2 27.2-18.2 43.9s6.5 32.2 18.2 43.9L160 272l128 128c12.5 12.5 32.8 12.5 45.3 0l32-32c12.5-12.5 12.5-32.8 0-45.3L288 288l45.7-45.7c11.7-11.7 18.2-27.2 18.2-43.9s-6.5-32.2-18.2-43.9L320 128l32-32c12.5-12.5 32.8-12.5 45.3 0l62.4 62.4c12.5 12.5 12.5 32.8 0 45.3z"/>
+                            </svg>
+                        </div>
+                        <h3 class="text-xl font-semibold text-white">Threat Hunt</h3>
+                        <p class="text-sm text-gray-400 mt-2 mb-4">Proactive threat hunting system</p>
+                        <span class="status-badge bg-green-500 bg-opacity-20 text-green-400">Active</span>
+                        <a href="#" class="text-blue-500 hover:text-blue-400 text-sm inline-block font-medium transition duration-300">Execute →</a>
+                    </div>
+                    <div class="bg-gray-800 rounded-2xl p-6 shadow-xl flex flex-col items-center text-center animate-fadeIn card-glow cursor-pointer" onclick="toggleGlow(this)" style="animation-delay: 0.6s;">
+                        <div class="text-4xl text-blue-400 mb-4">
+                            <svg xmlns="http://www.w3.org/2000/svg" fill="currentColor" viewBox="0 0 512 512" class="w-10 h-10">
+                                <path d="M448 32H64c-17.7 0-32 14.3-32 32v256c0 17.7 14.3 32 32 32h64v128h-32c-13.3 0-24 10.7-24 24s10.7 24 24 24h256c13.3 0 24-10.7 24-24s-10.7-24-24-24h-32V352h64c17.7 0 32-14.3 32-32V64c0-17.7-14.3-32-32-32zM416 320H96V64h320v256zM288 384c0 17.7-14.3 32-32 32h-32c-17.7 0-32-14.3-32-32v-32h96v32z"/>
+                            </svg>
+                        </div>
+                        <h3 class="text-xl font-semibold text-white">Export Intel</h3>
+                        <p class="text-sm text-gray-400 mt-2 mb-4">Generate comprehensive reports</p>
+                        <span class="status-badge bg-yellow-500 bg-opacity-20 text-yellow-400">Available</span>
+                        <a href="#" class="text-blue-500 hover:text-blue-400 text-sm inline-block font-medium transition duration-300">Execute →</a>
+                    </div>
+                    <div class="bg-gray-800 rounded-2xl p-6 shadow-xl flex flex-col items-center text-center animate-fadeIn card-glow cursor-pointer" onclick="toggleGlow(this)" style="animation-delay: 0.7s;">
+                        <div class="text-4xl text-blue-400 mb-4">
+                            <svg xmlns="http://www.w3.org/2000/svg" fill="currentColor" viewBox="0 0 512 512" class="w-10 h-10">
+                                <path d="M368 256c0 44.2-35.8 80-80 80h-80V176h80c44.2 0 80 35.8 80 80zm48 0c0-70.7-57.3-128-128-128H144c-17.7 0-32 14.3-32 32v256c0 17.7 14.3 32 32 32h144c70.7 0 128-57.3 128-128zm-416-64v64c0 17.7 14.3 32 32 32h32c17.7 0 32-14.3 32-32v-64c0-17.7-14.3-32-32-32H64c-17.7 0-32 14.3-32 32zm0 128v64c0 17.7 14.3 32 32 32h32c17.7 0 32-14.3 32-32v-64c0-17.7-14.3-32-32-32H64c-17.7 0-32 14.3-32 32z"/>
+                            </svg>
+                        </div>
+                        <h3 class="text-xl font-semibold text-white">Network Analysis</h3>
+                        <p class="text-sm text-gray-400 mt-2 mb-4">Real-time network monitoring</p>
+                        <span class="status-badge bg-blue-500 bg-opacity-20 text-blue-400">Monitoring</span>
+                        <a href="#" class="text-blue-500 hover:text-blue-400 text-sm inline-block font-medium transition duration-300">Execute →</a>
+                    </div>
+                </div>
+                <div class="text-center pt-8">
+                    <button class="bg-gray-800 border border-gray-700 hover:bg-gray-700 text-gray-400 text-sm font-medium py-3 px-6 rounded-lg transition duration-300">All systems operational</button>
+                </div>
+            </section>
+
+            <section id="about" class="space-y-6 pt-16">
+                <h2 class="text-3xl font-bold text-white text-center">About A.E.G.I.S</h2>
+                <div class="bg-gray-800 rounded-2xl p-8 shadow-xl animate-fadeIn" style="animation-delay: 0.8s;">
+                    <p class="text-lg text-gray-400 leading-relaxed max-w-4xl mx-auto">
+                        *A.E.G.I.S (Artificial Engine for Guarding Internet Security)* represents the cutting edge of cybersecurity technology. Our AI-driven platform combines machine learning with real-time threat intelligence to provide unparalleled protection against digital threats.
+                    </p>
+                    <p class="text-lg text-gray-400 leading-relaxed max-w-4xl mx-auto mt-4">
+                        Built on advanced neural networks and powered by continuous learning algorithms, A.E.G.I.S adapts to emerging threats in real-time, ensuring your digital assets remain secure in an ever-evolving threat landscape.
+                    </p>
+                    <p class="text-lg text-gray-400 leading-relaxed max-w-4xl mx-auto mt-4">
+                        Our comprehensive defense system integrates phishing detection, deepfake recognition, fake news identification, and advanced honeypot networks to create a multi-layered security approach that evolves with emerging cyber threats.
+                    </p>
+                    <div class="flex flex-wrap justify-center space-x-4 mt-8">
+                        <span class="status-badge bg-gray-600 bg-opacity-20 text-gray-400">AI-Powered</span>
+                        <span class="status-badge bg-gray-600 bg-opacity-20 text-gray-400">Real-time Protection</span>
+                        <span class="status-badge bg-gray-600 bg-opacity-20 text-gray-400">Advanced Analytics</span>
+                        <span class="status-badge bg-gray-600 bg-opacity-20 text-gray-400">Threat Intelligence</span>
+                        <span class="status-badge bg-gray-600 bg-opacity-20 text-gray-400">Machine Learning</span>
+                        <span class="status-badge bg-gray-600 bg-opacity-20 text-gray-400">Neural Networks</span>
+                    </div>
+                    <div class="text-center mt-8">
+                        <a href="#" class="text-blue-500 hover:text-blue-400 text-sm font-medium transition duration-300">Learn More About A.E.G.I.S →</a>
+                    </div>
+                </div>
+            </section>
+
+            <section id="personal-security" class="space-y-6 pt-16">
+                <div class="text-center">
+                    <span class="text-sm font-medium text-gray-400">A User Dashboard</span>
+                    <h2 class="text-3xl font-bold text-white mt-2">Personal Security Center</h2>
+                    <p class="text-lg text-gray-400 mt-2">Monitor your security metrics and manage your protection settings</p>
+                </div>
+                <div class="bg-gray-800 rounded-2xl p-8 shadow-xl grid grid-cols-1 md:grid-cols-3 gap-8 animate-fadeIn" style="animation-delay: 0.9s;">
+                    <div class="col-span-2 grid grid-cols-1 md:grid-cols-2 gap-8">
+                        <div class="bg-gray-900 rounded-xl p-6 flex flex-col items-center text-center">
+                            <div class="relative progress-circle mb-4">
+                                <svg class="w-full h-full" viewBox="0 0 120 120">
+                                    <circle class="progress-circle-bg" cx="60" cy="60" r="54"></circle>
+                                    <circle id="security-score-bar" class="progress-circle-bar" cx="60" cy="60" r="54" style="stroke-dasharray: 339.292; stroke-dashoffset: 20.35752;"></circle>
+                                </svg>
+                                <div class="absolute inset-0 flex items-center justify-center flex-col">
+                                    <span class="text-3xl font-bold text-white">94%</span>
+                                    <span class="text-xs text-gray-400">Security Score</span>
+                                </div>
+                            </div>
+                            <div class="text-sm text-gray-400">94/100</div>
+                            <div class="w-full mt-4 bg-gray-700 rounded-full h-2">
+                                <div class="bg-green-500 h-2 rounded-full" style="width: 94%;"></div>
+                            </div>
+                            <div class="text-xs text-gray-500 mt-1">Progress: 94%</div>
+                        </div>
+                        <div class="bg-gray-900 rounded-xl p-6 flex flex-col items-center text-center">
+                            <div class="relative progress-circle mb-4">
+                                <svg class="w-full h-full" viewBox="0 0 120 120">
+                                    <circle class="progress-circle-bg" cx="60" cy="60" r="54"></circle>
+                                    <circle id="threats-blocked-bar" class="progress-circle-bar" cx="60" cy="60" r="54" style="stroke-dasharray: 339.292; stroke-dashoffset: 101.7876;"></circle>
+                                </svg>
+                                <div class="absolute inset-0 flex items-center justify-center flex-col">
+                                    <span class="text-3xl font-bold text-white">1,247</span>
+                                    <span class="text-xs text-gray-400">Threats Blocked</span>
+                                </div>
+                            </div>
+                            <div class="text-sm text-gray-400">Threats Blocked: 1,247</div>
+                            <div class="w-full mt-4 bg-gray-700 rounded-full h-2">
+                                <div class="bg-red-500 h-2 rounded-full" style="width: 70%;"></div>
+                            </div>
+                            <div class="text-xs text-gray-500 mt-1">Progress: 70%</div>
+                        </div>
+                        <div class="bg-gray-900 rounded-xl p-6 flex flex-col items-center text-center">
+                            <div class="relative progress-circle mb-4">
+                                <svg class="w-full h-full" viewBox="0 0 120 120">
+                                    <circle class="progress-circle-bg" cx="60" cy="60" r="54"></circle>
+                                    <circle id="system-health-bar" class="progress-circle-bar" cx="60" cy="60" r="54" style="stroke-dasharray: 339.292; stroke-dashoffset: 6.78584;"></circle>
+                                </svg>
+                                <div class="absolute inset-0 flex items-center justify-center flex-col">
+                                    <span class="text-3xl font-bold text-white">98%</span>
+                                    <span class="text-xs text-gray-400">System Health</span>
+                                </div>
+                            </div>
+                            <div class="text-sm text-gray-400">98/100</div>
+                            <div class="w-full mt-4 bg-gray-700 rounded-full h-2">
+                                <div class="bg-green-500 h-2 rounded-full" style="width: 98%;"></div>
+                            </div>
+                            <div class="text-xs text-gray-500 mt-1">Progress: 98%</div>
+                        </div>
+                        <div class="bg-gray-900 rounded-xl p-6 flex flex-col items-center text-center">
+                            <div class="relative progress-circle mb-4">
+                                <svg class="w-full h-full" viewBox="0 0 120 120">
+                                    <circle class="progress-circle-bg" cx="60" cy="60" r="54"></circle>
+                                    <circle id="ai-efficiency-bar" class="progress-circle-bar" cx="60" cy="60" r="54" style="stroke-dasharray: 339.292; stroke-dashoffset: 44.10796;"></circle>
+                                </svg>
+                                <div class="absolute inset-0 flex items-center justify-center flex-col">
+                                    <span class="text-3xl font-bold text-white">87%</span>
+                                    <span class="text-xs text-gray-400">AI Efficiency</span>
+                                </div>
+                            </div>
+                            <div class="text-sm text-gray-400">87/100</div>
+                            <div class="w-full mt-4 bg-gray-700 rounded-full h-2">
+                                <div class="bg-yellow-500 h-2 rounded-full" style="width: 87%;"></div>
+                            </div>
+                            <div class="text-xs text-gray-500 mt-1">Progress: 87%</div>
+                        </div>
+                    </div>
+                    <div class="col-span-1 bg-gray-900 rounded-xl p-6 space-y-6">
+                        <div class="flex justify-between items-center text-white font-medium text-lg">
+                            <span>User Panel</span>
+                            <div class="flex space-x-2">
+                                <a href="#" class="text-blue-500 hover:text-blue-400 transition duration-300">Action</a>
+                                <a href="#" class="text-gray-500 hover:text-blue-400 transition duration-300">Achievements</a>
+                            </div>
+                        </div>
+                        <ul class="space-y-4">
+                            <li>
+                                <div class="flex justify-between items-center">
+                                    <span class="text-white font-medium">View Security Report</span>
+                                    <span class="status-badge bg-green-500 bg-opacity-20 text-green-400">Comprehensive</span>
+                                </div>
+                                <p class="text-sm text-gray-400">Comprehensive security analysis</p>
+                            </li>
+                            <li>
+                                <div class="flex justify-between items-center">
+                                    <span class="text-white font-medium">Export PDF Report</span>
+                                    <span class="status-badge bg-yellow-500 bg-opacity-20 text-yellow-400">Ready</span>
+                                </div>
+                                <p class="text-sm text-gray-400">Download detailed threat intelligence</p>
+                            </li>
+                            <li>
+                                <div class="flex justify-between items-center">
+                                    <span class="text-white font-medium">Performance Analytics</span>
+                                    <span class="status-badge bg-green-500 bg-opacity-20 text-green-400">Active</span>
+                                </div>
+                                <p class="text-sm text-gray-400">View system performance metrics</p>
+                            </li>
+                            <li>
+                                <div class="flex justify-between items-center">
+                                    <span class="text-white font-medium">System Configuration</span>
+                                    <span class="status-badge bg-blue-500 bg-opacity-20 text-blue-400">Available</span>
+                                </div>
+                                <p class="text-sm text-gray-400">Customize security settings</p>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </section>
+
+            <section id="security-tips" class="space-y-6 pt-16">
+                <div class="text-center">
+                    <span class="text-sm font-medium text-gray-400">Security Intelligence</span>
+                    <h2 class="text-3xl font-bold text-white mt-2">Security Tips & Threat Awareness</h2>
+                    <p class="text-lg text-gray-400 mt-2">Stay informed with daily security tips and current threat intelligence</p>
+                </div>
+                <div class="bg-gray-800 rounded-2xl p-8 shadow-xl grid grid-cols-1 lg:grid-cols-2 gap-8 animate-fadeIn" style="animation-delay: 1.0s;">
+                    <div class="bg-gray-900 rounded-xl p-6">
+                        <div class="flex justify-between items-center">
+                            <h3 class="text-xl font-bold text-white">Daily Security Tip</h3>
+                            <span class="status-badge bg-red-500 bg-opacity-20 text-red-400">High Priority</span>
+                        </div>
+                        <p class="text-sm text-gray-400 mt-1">Thursday, August 7, 2025</p>
+                        <h4 class="text-lg font-semibold text-white mt-4">Enable Two-Factor Authentication</h4>
+                        <p class="text-sm text-gray-400 mt-2">Add an extra layer of security to your accounts by enabling 2FA wherever possible.</p>
+                        <div class="flex items-center space-x-4 mt-4 text-gray-400 text-sm">
+                            <span class="flex items-center space-x-1"><i class="far fa-clock"></i> 5 min</span>
+                            <span class="flex items-center space-x-1"><i class="fas fa-tools"></i> Easy</span>
+                            <span class="flex items-center space-x-1"><i class="fas fa-user-lock"></i> Authentication</span>
+                        </div>
+                        <div class="mt-4 flex items-center space-x-2">
+                            <input type="checkbox" id="tip1" class="form-checkbox h-4 w-4 text-blue-600 bg-gray-700 border-gray-600 rounded">
+                            <label for="tip1" class="text-sm text-gray-400">Mark as implemented</label>
+                            <span class="ml-auto text-sm text-gray-500">Tip 1 of 3</span>
+                        </div>
+                    </div>
+                    <div class="bg-gray-900 rounded-xl p-6">
+                        <div class="flex justify-between items-center mb-4">
+                            <h3 class="text-xl font-bold text-white">Current Threats</h3>
+                            <a href="#" class="text-blue-500 text-sm font-medium">View Full Threat Report →</a>
+                        </div>
+                        <ul class="space-y-4">
+                            <li>
+                                <h4 class="text-lg font-semibold text-white flex justify-between items-center">Phishing Attacks<span class="status-badge bg-red-500 bg-opacity-20 text-red-400">high</span></h4>
+                                <p class="text-sm text-gray-400">Sophisticated email scams targeting credentials</p>
+                                <div class="w-full bg-gray-700 rounded-full h-2 mt-2">
+                                    <div class="bg-yellow-500 h-2 rounded-full" style="width: 23%;"></div>
+                                </div>
+                                <p class="text-xs text-gray-500 mt-1">23% this month</p>
+                            </li>
+                            <li>
+                                <h4 class="text-lg font-semibold text-white flex justify-between items-center">Ransomware<span class="status-badge bg-red-500 bg-opacity-20 text-red-400">critical</span></h4>
+                                <p class="text-sm text-gray-400">Malware that encrypts files for ransom</p>
+                                <div class="w-full bg-gray-700 rounded-full h-2 mt-2">
+                                    <div class="bg-red-500 h-2 rounded-full" style="width: 15%;"></div>
+                                </div>
+                                <p class="text-xs text-gray-500 mt-1">15% this month</p>
+                            </li>
+                            <li>
+                                <h4 class="text-lg font-semibold text-white flex justify-between items-center">Social Engineering<span class="status-badge bg-yellow-500 bg-opacity-20 text-yellow-400">medium</span></h4>
+                                <p class="text-sm text-gray-400">Psychological manipulation to gain access</p>
+                                <div class="w-full bg-gray-700 rounded-full h-2 mt-2">
+                                    <div class="bg-green-500 h-2 rounded-full" style="width: 7%;"></div>
+                                </div>
+                                <p class="text-xs text-gray-500 mt-1">7% this month</p>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </section>
+
+            <section id="security-guide" class="space-y-6 pt-16">
+                <div class="text-center">
+                    <span class="text-sm font-medium text-gray-400">Complete Security Guide</span>
+                    <h2 class="text-3xl font-bold text-white mt-2">Complete Security Guide</h2>
+                </div>
+                <div class="bg-gray-800 rounded-2xl p-8 shadow-xl grid grid-cols-1 md:grid-cols-3 gap-8 animate-fadeIn" style="animation-delay: 1.1s;">
+                    <div class="bg-gray-900 rounded-xl p-6">
+                        <h4 class="text-lg font-semibold text-white">Verify Email Senders</h4>
+                        <p class="text-sm text-gray-400 mt-2">Always verify the sender's identity before clicking links or downloading attachments from emails.</p>
+                        <div class="flex items-center space-x-4 mt-4 text-gray-400 text-sm">
+                            <span class="flex items-center space-x-1"><i class="far fa-clock"></i> 5 min</span>
+                            <span class="flex items-center space-x-1"><i class="fas fa-tools"></i> High</span>
+                            <span class="flex items-center space-x-1"><i class="fas fa-envelope"></i> Email Security</span>
+                        </div>
+                    </div>
+                    <div class="bg-gray-900 rounded-xl p-6">
+                        <h4 class="text-lg font-semibold text-white">Secure Your Wi-Fi Network</h4>
+                        <p class="text-sm text-gray-400 mt-2">Use WPA3 encryption and change default router passwords. Avoid public Wi-Fi for sensitive tasks.</p>
+                        <div class="flex items-center space-x-4 mt-4 text-gray-400 text-sm">
+                            <span class="flex items-center space-x-1"><i class="far fa-clock"></i> 10 min</span>
+                            <span class="flex items-center space-x-1"><i class="fas fa-tools"></i> High</span>
+                            <span class="flex items-center space-x-1"><i class="fas fa-wifi"></i> Network</span>
+                        </div>
+                    </div>
+                    <div class="bg-gray-900 rounded-xl p-6">
+                        <h4 class="text-lg font-semibold text-white">Keep Software Updated</h4>
+                        <p class="text-sm text-gray-400 mt-2">Regularly update your operating system, browsers, and applications to patch security vulnerabilities.</p>
+                        <div class="flex items-center space-x-4 mt-4 text-gray-400 text-sm">
+                            <span class="flex items-center space-x-1"><i class="far fa-clock"></i> 15 min</span>
+                            <span class="flex items-center space-x-1"><i class="fas fa-tools"></i> High</span>
+                            <span class="flex items-center space-x-1"><i class="fas fa-shield-alt"></i> Mobile Device Security</span>
+                        </div>
+                    </div>
+                    <div class="bg-gray-900 rounded-xl p-6">
+                        <h4 class="text-lg font-semibold text-white">Mobile Device Security</h4>
+                        <p class="text-sm text-gray-400 mt-2">Use screen locks, enable remote wipe capabilities, and avoid downloading apps from unknown sources.</p>
+                        <div class="flex items-center space-x-4 mt-4 text-gray-400 text-sm">
+                            <span class="flex items-center space-x-1"><i class="far fa-clock"></i> 10 min</span>
+                            <span class="flex items-center space-x-1"><i class="fas fa-tools"></i> Medium</span>
+                            <span class="flex items-center space-x-1"><i class="fas fa-mobile-alt"></i> Mobile Security</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="text-center mt-8 text-gray-400 text-sm">
+                    Completed: 0/6 tips
+                </div>
+            </section>
+        </main>
+        
+        <footer class="text-center text-gray-500 text-sm py-8 relative z-10">
+            <p>Powered by Flask, Firebase, and OpenAI •</p>
+            <p class="mt-2">© 2024 A.E.G.I.S. (Artificial Engine for Guarding Internet Security). All rights reserved. Built with advanced AI for next-generation cybersecurity.</p>
+        </footer>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
