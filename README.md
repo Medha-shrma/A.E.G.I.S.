@@ -66,13 +66,7 @@ Contributions are welcome! Please open issues or submit pull requests for improv
 ## 📄 License
 This project is licensed under the MIT License. See [LICENSE](LICENSE) for details.
 
----
 
-## 📬 Contact
-- **GitHub**: [YourUsername](https://github.com/YourUsername)
-- **Email**: your.email@example.com
-
----
 
 > _"Empowering users to stay secure in a digital world."_
 
